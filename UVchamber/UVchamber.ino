@@ -30,12 +30,12 @@
 #include <TM1637Display.h>
 
 
-#define CLK 0
-#define DIO 2
-#define S1 12
-#define S2 14
-#define SW 16
-#define RELEOUT 4
+#define CLK 5 // D1
+#define DIO 13 // D7
+#define S1 12 // D6
+#define S2 14 // D5
+#define SW 16 // D0
+#define RELEOUT 4 // D2
 
 TM1637Display display(CLK, DIO);
 EncButton enc(S1, S2, SW);
